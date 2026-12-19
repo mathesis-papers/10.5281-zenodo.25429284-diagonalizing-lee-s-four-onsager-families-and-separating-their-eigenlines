@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 82696,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "a30e90e5042ecf917162439bb22a93c0816b01de3b354a5fcf1d75ba30542993",
+      "sha256": "a30e90e5042ecf917162439bb22a93c0816b01de3b354a5fcf1d75ba30542993"
+    },
+    "source": {
+      "bytes": 6903,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "9f1bb18edad1484c404cdc800efb9a833bbf176039c860571ca271c393c5e998",
+      "sha256": "9f1bb18edad1484c404cdc800efb9a833bbf176039c860571ca271c393c5e998"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We answer Lee’s Problem 11.1 (arXiv:2611.28581v1, §11, (62) on p. 24, problem on p. 25) by showing that every listed element acts diagonalizably on every finite-dimensional irreducible Onsager module over an algebraically closed field of characteristic zero. Four lines in each evaluation module of dimension two yield common eigenbases and transition matrices for Problems 11.2 and 11.3. With r nontrivial regular factors, the first r operators in each family distinguish all its common eigenlines, and this bound is sharp. When all these factors have dimension two and r > 0, the optimal initial lengths are ⌊r/2⌋ + 1 for Aₖ, Bₖ and r for ψ and its tilde counterpart.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 2,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "806bbaa02ba8a926d25aee810c677646f47e5e3d",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/806bbaa02ba8a926d25aee810c677646f47e5e3d/D5/S3/LinearAlgebra/Onsager/LeeDiagonalizability.lean#L721"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 82696,
+      "sha256": "a30e90e5042ecf917162439bb22a93c0816b01de3b354a5fcf1d75ba30542993",
+      "url": "/api/v1/collected-papers/lee-2026-onsager-diagonalizability/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-19T20:47:48.240775462Z",
+    "record": "lee-2026-onsager-diagonalizability",
+    "repository_name": "10.5281-zenodo.25429284-diagonalizing-lee-s-four-onsager-families-and-separating-their-eigenlines",
+    "source": {
+      "bytes": 6903,
+      "sha256": "9f1bb18edad1484c404cdc800efb9a833bbf176039c860571ca271c393c5e998",
+      "url": "/api/v1/collected-papers/lee-2026-onsager-diagonalizability/files/source?version=2"
+    },
+    "title": "Diagonalizing Lee’s four Onsager families and separating their eigenlines",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-19T20:47:48.240775462Z",
+        "revision": "2",
+        "version": 2,
+        "version_label": null
+      }
+    ],
+    "work": "lee-2026-onsager-diagonalizability"
+  }
+}

@@ -1,0 +1,330 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Diagonalizing Lee's four Onsager families and separating their eigenlines},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Onsager Lie algebra; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\OO}{\mathcal O}
+\newcommand{\slie}{\mathfrak{sl}_2}
+\newcommand{\Sym}{\operatorname{Sym}}
+\title{Diagonalizing Lee's four Onsager families\\ and separating their eigenlines}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{19 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We answer Lee's Problem~11.1 (arXiv:2611.28581v1, \S11, (62) on p.~24,
+problem on p.~25) by showing that every listed element acts diagonalizably
+on every finite-dimensional irreducible Onsager module over an algebraically
+closed field of characteristic zero. Four lines in each evaluation module
+of dimension two yield common eigenbases and transition matrices for
+Problems~11.2 and~11.3. With $r$ nontrivial regular factors, the first $r$
+operators in each family distinguish all its common eigenlines, and this
+bound is sharp. When all these factors have dimension two and $r>0$, the
+optimal initial lengths are $\lfloor r/2\rfloor+1$ for $A_k,B_k$ and $r$
+for $\psi_{k+1},\widetilde\psi_{k+1}$.
+\end{abstract}
+
+\section{The four families}
+
+Let $F$ be algebraically closed of characteristic zero. The Onsager Lie
+algebra $\OO$ over $F$ has generators $A,B$ and defining relations
+\[
+ [A,[A,[A,B]]]=4[A,B],\qquad [B,[B,[B,A]]]=4[B,A].
+\]
+Let $V$ be a nonzero finite-dimensional irreducible $\OO$-module.
+Lee asks which elements of four families are diagonalizable on $V$.
+All are, and we will determine how many operators suffice to distinguish
+the common eigenlines within each family. Lee describes their actions on six decompositions of $V$
+\cite[Theorems 10.1 and 10.2]{lee}. Even a block diagonal action leaves
+the Jordan form within each block undetermined. We find eigenvectors by
+taking tensor products of weight bases at the evaluation points.
+
+Roan's embedding \cite[p.~9, (27)]{lee} realizes $\OO$ inside
+$\slie(F[t,t^{-1}])$ with generators
+\[
+ A=\begin{pmatrix}0&1\\1&0\end{pmatrix},\qquad
+ B=\begin{pmatrix}0&t\\t^{-1}&0\end{pmatrix}.
+\]
+Put $z=(t+t^{-1})/2$, $d=(t-t^{-1})/2$, $c=(1+z)/2$ and
+\[
+ P=\tfrac12\begin{pmatrix}d&1+t\\1+t^{-1}&-d\end{pmatrix},\qquad
+ Q=\tfrac12\begin{pmatrix}-d&1+t\\1+t^{-1}&d\end{pmatrix}.
+\]
+By Lee's Lemma~4.1 \cite[p.~9]{lee}, the list in \cite[p.~24, (62)]{lee} is
+\begin{equation}\label{list}
+ (A_k,B_k,\psi_{k+1},\widetilde\psi_{k+1})=(-c)^k(A,B,P,Q)
+ \qquad(k=0,1,\ldots).
+\end{equation}
+Here multiplication takes place in the Laurent matrix algebra. Write
+$X[k]=(-c)^kX$ for each row $X\in\{A,B,P,Q\}$. We call an evaluation
+regular if $t\ne\pm1$. Let $r$ count the nontrivial regular factors in
+the classification recalled below, one per inversion orbit.
+
+\begin{theorem}\label{main}
+Every operator in \eqref{list} is diagonalizable on $V$. Each of the four
+families has a common eigenbasis. The joint eigenvalues for $0\le k<r$
+distinguish all the basis lines in each row.
+\end{theorem}
+
+\section{Evaluation and the four lines}
+
+We explain the evaluation model and the meaning of $r$. Under the embedding,
+$\OO$ consists of all traceless Laurent matrices $M$ satisfying
+$M(t^{-1})=A M(t) A$. Indeed, both generators satisfy this condition.
+Conversely, the upper right entry of such a matrix determines the lower
+left by inversion, and the diagonal entry is anti-invariant. The Laurent
+ring is spanned over $F[z]$ by $1,t$ since $t^{-1}=2z-t$ and
+$t^2=2zt-1$. Subtracting the inverse shows that every anti-invariant
+entry belongs to $dF[z]$. Thus $A,B,[A,B]=\operatorname{diag}(-2d,2d)$
+span the indicated space over $F[z]$. By \eqref{list} all polynomial
+multiples in $z$ of $A,B$ belong to $\OO$, as do their brackets.
+
+Apply Neher, Savage and Senesi \cite[Definition 4.7, p.~12, and
+Proposition 6.2, p.~25]{nss} to the multiplicative group with inversion
+and the order-two automorphism $M\mapsto AMA$ of $\slie(F)$.
+Every such $V$ is a tensor product of irreducible evaluation modules
+at representatives of distinct inversion orbits. At either fixed point
+the image is $FA$, so the irreducible factor is one-dimensional.
+Write $\chi(M)$ for the sum of these scalar actions, taking omitted
+factors to contribute zero. At a remaining point $t_i\ne\pm1$ the
+image is $\slie(F)$, since $A,B(t_i),[A,B(t_i)]$ are independent.
+Discard trivial factors and fix a module identification
+\begin{equation}\label{model}
+ V\simeq F_\chi\otimes\bigotimes_{i=1}^r\Sym^{m_i}(F^2),
+ \qquad m_i\ge1 .
+\end{equation}
+Here $F_\chi$ denotes the scalar module. A Lie element acts by a sum
+over the factors, acting on each symmetric power by the derivation
+extending its action on $F^2$.
+
+To recall why these powers suffice, let $e,f,h$ be the standard upper,
+lower and diagonal generators of $\slie$, with $[e,f]=h$ and
+$[h,e]=2e$, $[h,f]=-2f$. In an irreducible factor choose an
+$h$-eigenvector $v$ of weight $m$ killed by $e$, by raising until the
+next weight is absent. The vectors $f^jv$ have distinct weights $m-2j$
+until they vanish. Induction gives $ef^jv=j(m-j+1)f^{j-1}v$ for $j>0$.
+If $f^{n+1}v$ is the first zero, then $m=n$. The string spans by
+irreducibility, and the identical string starting at the $n$th power
+of the first coordinate vector spans $\Sym^n(F^2)$.
+
+\begin{proof}[Proof of Theorem~\ref{main}]
+Write $u(s)=(1,s)^{\mathsf T}$.
+At $t=t_i$ set $b=t_i^{-1}$ and $c_i=c(t_i)=(1+t_i)^2/(4t_i)$.
+The two columns $u(s_+),u(s_-)$ have eigenvalues $\lambda_i,-\lambda_i$
+for $X(t_i)$ as follows.
+\[
+\begin{array}{c|rrc}
+ X&s_+&s_-&\lambda_i\\ \hline
+ A&1&-1&1\\
+ B&b&-b&1\\
+ P&b&-1&c_i\\
+ Q&1&-b&c_i
+\end{array}
+\]
+Indeed $B(t_i)u(s)=(t_i s,b)^{\mathsf T}$. For $2P(t_i)u(s)$ the entries
+are $d(t_i)+(1+t_i)s$ and $1+b-d(t_i)s$. Substituting $b,-1$
+gives $2c_i u(b),-2c_i u(-1)$, respectively. Replacing $d$ by $-d$
+and substituting $1,-b$ gives the last row. Each pair of columns is
+independent since $b\ne0,-1$.
+
+Fix a nonzero $v_\chi\in F_\chi$. With the slopes from row $X$ at point
+$t_i$, the common eigenbasis for that family is
+\begin{equation}\label{basis}
+ v^X_{\mathbf j}=v_\chi\otimes
+ \bigotimes_{i=1}^r u(s_{i,+})^{m_i-j_i}u(s_{i,-})^{j_i},
+ \qquad 0\le j_i\le m_i.
+\end{equation}
+These are tensor products of monomial bases. By the derivation rule,
+$X[k]$ has eigenvalue
+\begin{equation}\label{eigen}
+ \chi(X[k])+\sum_{i=1}^r(-c_i)^k\lambda_i(m_i-2j_i)
+ \quad\text{on }v^X_{\mathbf j}.
+\end{equation}
+The $c_i$ are distinct since equal values give equal $t+t^{-1}$ and hence
+the same inversion orbit. Also $c_i\ne0$. If two tuples give equal
+eigenvalues for $0\le k<r$, subtraction eliminates the character.
+The Vandermonde matrix $((-c_i)^k)_{k,i}$ is invertible, so
+$2\lambda_i(j_i-j'_i)=0$ for every $i$. The tuples agree since
+$\lambda_i\ne0$ and the characteristic is zero. For $r=0$ the empty
+tensor product gives just $v_\chi$.
+\end{proof}
+
+\paragraph{The four lines in earlier work.}
+Hartwig \cite[Theorems 1.7, 1.8 and 2.4, Note 2.6]{hart} treats the
+standard pair and its extension to the tetrahedron algebra after scalar
+shifts. The lines above are precisely those in the polynomial model of
+Ito and Terwilliger \cite[(40), Proposition 14.8 and Lemma 14.9]{ito}.
+Indeed set
+\[
+ (\beta_0,\beta_1,\beta_2,\beta_3)=(-b,-1,1,b),\qquad
+ z_j=w_j u(\beta_j),\qquad (w_0,w_1,w_2,w_3)=(1,-b,b,-1).
+\]
+Then $\sum z_j=\sum\beta_j z_j=0$, and $z_0,z_1$ are independent.
+Their $x_{ij}$ has eigenvalues $-1,1$ on $z_i,z_j$ respectively.
+Thus our table identifies $(A,B,P,Q)$ at this point with
+$(x_{12},x_{03},-c_i x_{31},c_i x_{02})$. Their cross ratio
+\cite[Theorem 14.12]{ito} is $-(1-b)^2/(4b)=1-c_i$.
+This explains the common factor $(-c_i)^k$ in terms of the powers of
+the evaluation parameter minus one in Lee's earlier bases
+\cite[(49)--(51), (64)--(66)]{old}.
+
+\section{How many operators are needed?}
+
+\begin{theorem}\label{sharp}
+For each row and $r\ge1$, no fixed choice of fewer than $r$ indices
+separates the lines for all modules with $r$ nontrivial regular factors.
+If all $m_i=1$, the least length of an initial segment that works uniformly is
+$\lfloor r/2\rfloor+1$ for $A,B$ and $r$ for $P,Q$.
+\end{theorem}
+
+\begin{proof}
+Any distinct $c_i\in F\setminus\{0,1\}$ occur. Solve
+$t_i+t_i^{-1}=4c_i-2$ and use the irreducible tensor product in
+\cite[Proposition 6.2]{nss}. For the first assertion choose $c_i=i+1$.
+For fewer than $r$ prescribed indices, the matrix
+$(({-c_i})^k\lambda_i)_{k,i}$ has a nonzero rational null vector.
+Clear denominators to obtain an integer vector $h$. Take
+$m_i=\max(1,|h_i|)$ and let $j_i,j_i'$ be the positive and negative
+parts of $h_i$. By \eqref{eigen} these distinct tuples agree on every
+prescribed index.
+
+Now let all $m_i=1$. For $A,B$, a collision at $k=0$ gives equally
+many entries $1$ and $-1$ in $\mathbf j-\mathbf j'$. Call that number
+$s\le\lfloor r/2\rfloor$. Agreement through $k=s$ equates the first
+$s$ power sums of the two disjoint sets of corresponding $c_i$.
+These determine the sets. Indeed, for either set $E$ the polynomial
+$f(y)=\prod_{a\in E}(1-ay)$ satisfies
+\[
+ -yf'(y)=f(y)\sum_{k\ge1}\Big(\sum_{a\in E}a^k\Big)y^k
+\]
+as formal series. Comparing coefficients successively determines all
+$s$ coefficients after the constant term, since $1,\ldots,s$ are invertible.
+Thus $s=0$.
+
+For sharpness put $n=\lfloor r/2\rfloor$. If $n>0$, take the roots of
+$x^n=2$ and of $x^n=3$ as two sets of $n$ nodes, adding an unused
+distinct regular node if $r$ is odd. The two indicator tuples agree
+through $k=n-1$ since both sets have vanishing power sums for
+$1\le k<n$ by the geometric sum formula. For $r=1$ an empty list
+cannot distinguish two lines. For $P,Q$ take all $r$ roots of
+$x^r=2$. The extra factor $\lambda_i=c_i$ makes the zero and all-one
+tuples agree for $0\le k<r-1$, using the vanishing sums of powers
+$1,\ldots,r-1$. Theorem~\ref{main} supplies the upper bound.
+\end{proof}
+
+\section{Changing the common eigenbasis}
+
+Ito and Terwilliger give elementary basis changes for the polynomial
+model \cite[Theorem 13.1 and Proposition 14.16]{ito}. With our normalization
+one formula covers all ordered pairs. Order the tuples in \eqref{basis}
+lexicographically, last index fastest.
+Let $S_{X,i}$ have the two columns from row $X$, in the displayed order.
+For any two rows $X,Y$, the matrix taking $Y$-coordinates to $X$-coordinates is
+\begin{equation}\label{change}
+ T_{X\leftarrow Y}=\bigotimes_{i=1}^r
+ \Sym^{m_i}\big(S_{X,i}^{-1}S_{Y,i}\big).
+\end{equation}
+Here $\Sym^m$ acts by substitution on monomials. Explicitly, write
+$S_{X,i}^{-1}S_{Y,i}=\left(\begin{smallmatrix}a&b'\\ g&h\end{smallmatrix}\right)$.
+Row $\ell$, column $j$ of the corresponding factor, numbered from zero,
+is the coefficient
+\[
+ [x^\ell]\,(a+gx)^{m_i-j}(b'+hx)^j .
+\]
+Indeed the two columns express the $Y$-vectors in the local $X$-basis.
+Multiplying their powers and counting occurrences of the second vector
+gives this coefficient. Taking tensor products yields \eqref{change},
+with value $(1)$ for $r=0$. For instance, $A$ and $Q$ share their first
+column, so $T_{A\leftarrow Q}$ is upper triangular.
+
+\begin{corollary}\label{third}
+The three families of Lee's third basis \cite[(23), Lemma 4.2]{lee}
+also admit common eigenbases within each family, with the same transition
+rule and separation by the first $r$ terms.
+\end{corollary}
+\begin{proof}
+The three rows are $z^kA,z^kB,z^k[A,B]$. For the third row use the
+coordinate columns with eigenvalues $-2d(t_i),2d(t_i)$, both nonzero.
+Use $z(t_i)$ in place of $-c_i$ throughout \eqref{eigen}. These nodes
+are distinct even if one is zero, so the same Vandermonde proof applies.
+\end{proof}
+
+\paragraph{Recovering the data from $A,B$.}
+The Drinfel'd polynomial encodes the regular parameters and degrees in
+the tetrahedron model \cite[Theorem 17.6 and Corollary 17.7]{ito}.
+Here one can instead use linear dependence among centered operators.
+Compute $A_k$ by Lee's recursion \cite[Lemma 3.3, p.~4]{lee}.
+For an operator $D$ put $\tau(D)=\operatorname{tr}(D)/\dim V$.
+By \eqref{eigen}, averaging over all tuples gives $\tau(A_k)=\chi(A_k)$
+and likewise for $B_k$. Hence
+\[
+ D_k=A_k-\tau(A_k)I=\sum_{i=1}^r(-c_i)^k H_i,
+\]
+where $H_i$ acts on the $i$th factor by $A$ and on the tensor product
+has eigenvalues $m_i-2j_i$ in the $A$-basis. The $H_i$ are linearly
+independent since one can vary just $j_i$ in a putative relation. Thus the first
+dependence $\sum_{k=0}^n p_k D_k=0$ with $p_n=1$ gives
+$\sum_{k=0}^n p_k x^k=\prod_i(x+c_i)$, since the polynomial must vanish
+at every $-c_i$ and this product suffices. This includes $D_0=0$
+with constant polynomial $1$ when $r=0$.
+
+Choose either root of $t+t^{-1}=4c_i-2$ for each $i$. Inverting $t_i$
+conjugates the local matrices by $A$ and induces the corresponding
+change on the symmetric power.
+Inverting the Vandermonde matrix recovers the $H_i$ and each $m_i$
+is the number of distinct eigenvalues of $H_i$ minus one.
+The scalar shifts on $A,B$ are $\tau(A),\tau(B)$. Thus \eqref{model}
+gives both generator matrices in the model. Solve the two linear
+intertwining equations for a single map from the model to $V$.
+A nonzero solution exists by \eqref{model} and is invertible by
+irreducibility. Use it to transport all four bases.
+
+\paragraph{Formal scope.}
+In the Lean namespace \texttt{LeeOnsager},
+\href{https://github.com/the-omega-institute/trureturing/blob/806bbaa02ba8a926d25aee810c677646f47e5e3d/D5/S3/LinearAlgebra/Onsager/PolynomialForm.lean#L718}{\small\texttt{laurentEmbedding\_\allowbreak families}}
+gives the Laurent images of the recursive polynomial families.
+The declaration
+\href{https://github.com/the-omega-institute/trureturing/blob/806bbaa02ba8a926d25aee810c677646f47e5e3d/D5/S3/LinearAlgebra/Onsager/LeeDiagonalizability.lean#L721}{\small\texttt{source\_\allowbreak families\_\allowbreak act\_\allowbreak diagonalizably}}
+gives the spanning of $V$ by eigenspaces for each operator in the Laurent realization
+for every $k$. The identification with the presentation uses
+\cite[p.~9]{lee}. The eigenbases, separation bound, recovery and changes of basis
+are proved here by the evaluation argument.
+
+\begin{thebibliography}{9}
+\small\raggedright\setlength{\itemsep}{2pt}
+\bibitem{hart} B. Hartwig, \emph{The tetrahedron algebra and its finite-dimensional
+irreducible modules}, \href{https://arxiv.org/abs/math/0606197v1}{arXiv:math/0606197v1} (2006).
+\bibitem{ito} T. Ito and P. Terwilliger, \emph{Finite-dimensional irreducible modules
+for the three-point $\mathfrak{sl}_2$ loop algebra},
+\href{https://arxiv.org/abs/0707.2313v1}{arXiv:0707.2313v1} (2007).
+\bibitem{old} J.-H. Lee, \emph{Four bases for the Onsager Lie algebra related by a
+$\mathbb Z_2\times\mathbb Z_2$ action},
+\href{https://arxiv.org/abs/2501.18364v1}{arXiv:2501.18364v1} (2025).
+\bibitem{lee} J.-H. Lee, \emph{Some attractive bases for the Onsager Lie algebra},
+\href{https://arxiv.org/abs/2611.28581v1}{arXiv:2611.28581v1} (2026).
+\bibitem{nss} E. Neher, A. Savage and P. Senesi,
+\emph{Irreducible finite-dimensional representations of equivariant map algebras},
+\href{https://arxiv.org/abs/0906.5189v4}{arXiv:0906.5189v4} (2011).
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}

@@ -1,0 +1,127 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:lee-2026-onsager-diagonalizability:2:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "806bbaa02ba8a926d25aee810c677646f47e5e3d",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/806bbaa02ba8a926d25aee810c677646f47e5e3d/D5/S3/LinearAlgebra/Onsager/LeeDiagonalizability.lean#L721"
+      },
+      "lineage": "collected:lee-2026-onsager-diagonalizability:s1",
+      "macros": {
+        "\\OO": "\\mathcal O",
+        "\\Sym": "\\operatorname{Sym}",
+        "\\slie": "\\mathfrak{sl}_2"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "lee-2026-onsager-diagonalizability",
+      "scope": "in_scope",
+      "statement": "Every operator in \\eqref{list} is diagonalizable on $V$. Each of the four\nfamilies has a common eigenbasis. The joint eigenvalues for $0\\le k<r$\ndistinguish all the basis lines in each row.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Diagonalizing Lee’s four Onsager families and separating their eigenlines",
+      "toolchain": null,
+      "version": 2,
+      "work": "lee-2026-onsager-diagonalizability"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:lee-2026-onsager-diagonalizability:2:s2",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "806bbaa02ba8a926d25aee810c677646f47e5e3d",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/806bbaa02ba8a926d25aee810c677646f47e5e3d/D5/S3/LinearAlgebra/Onsager/LeeDiagonalizability.lean#L721"
+      },
+      "lineage": "collected:lee-2026-onsager-diagonalizability:s2",
+      "macros": {
+        "\\OO": "\\mathcal O",
+        "\\Sym": "\\operatorname{Sym}",
+        "\\slie": "\\mathfrak{sl}_2"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "lee-2026-onsager-diagonalizability",
+      "scope": "in_scope",
+      "statement": "For each row and $r\\ge1$, no fixed choice of fewer than $r$ indices\nseparates the lines for all modules with $r$ nontrivial regular factors.\nIf all $m_i=1$, the least length of an initial segment that works uniformly is\n$\\lfloor r/2\\rfloor+1$ for $A,B$ and $r$ for $P,Q$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Diagonalizing Lee’s four Onsager families and separating their eigenlines",
+      "toolchain": null,
+      "version": 2,
+      "work": "lee-2026-onsager-diagonalizability"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:lee-2026-onsager-diagonalizability:2:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "806bbaa02ba8a926d25aee810c677646f47e5e3d",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/806bbaa02ba8a926d25aee810c677646f47e5e3d/D5/S3/LinearAlgebra/Onsager/LeeDiagonalizability.lean#L721"
+      },
+      "lineage": "collected:lee-2026-onsager-diagonalizability:s3",
+      "macros": {
+        "\\OO": "\\mathcal O",
+        "\\Sym": "\\operatorname{Sym}",
+        "\\slie": "\\mathfrak{sl}_2"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "lee-2026-onsager-diagonalizability",
+      "scope": "in_scope",
+      "statement": "The three families of Lee's third basis \\cite[(23), Lemma 4.2]{lee}\nalso admit common eigenbases within each family, with the same transition\nrule and separation by the first $r$ terms.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Diagonalizing Lee’s four Onsager families and separating their eigenlines",
+      "toolchain": null,
+      "version": 2,
+      "work": "lee-2026-onsager-diagonalizability"
+    }
+  ]
+}
