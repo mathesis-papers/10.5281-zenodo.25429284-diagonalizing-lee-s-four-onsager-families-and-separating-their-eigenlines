@@ -5,13 +5,15 @@
 We answer Lee’s Problem 11.1 (arXiv:2611.28581v1, §11, (62) on p. 24, problem on p. 25) by showing that every listed element acts diagonalizably on every finite-dimensional irreducible Onsager module over an algebraically closed field of characteristic zero. Four lines in each evaluation module of dimension two yield common eigenbases and transition matrices for Problems 11.2 and 11.3. With r nontrivial regular factors, the first r operators in each family distinguish all its common eigenlines, and this bound is sharp. When all these factors have dimension two and r > 0, the optimal initial lengths are ⌊r/2⌋ + 1 for Aₖ, Bₖ and r for ψ and its tilde counterpart.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25429285](https://doi.org/10.5281/zenodo.25429285)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25429284](https://doi.org/10.5281/zenodo.25429284)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [lee-2026-onsager-diagonalizability](https://mathesis-omega-research.apps.chrono-ai.fun/papers/lee-2026-onsager-diagonalizability?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Diagonalizing Lee’s four Onsager families and separating their eigenlines. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/lee-2026-onsager-diagonalizability?version=2
+Haobo Ma, Wenlin Zhang (2026). Diagonalizing Lee’s four Onsager families and separating their eigenlines. Mathesis, version 2. https://doi.org/10.5281/zenodo.25429285
 
 ## Statement progress
 
